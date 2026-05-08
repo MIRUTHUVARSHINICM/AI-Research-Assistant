@@ -1,0 +1,6 @@
+flask
+transformers
+torch
+sentence-transformers
+PyPDF2
+nltk
